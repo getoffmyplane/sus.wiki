@@ -6,13 +6,10 @@ Widgets are fronts for applications:
 They can either be:
 * a simple icon (to launch the application) (e.g. contact Rolodex)
 * a view of the data (with an option to launch the application) (e.g. a list of your important and their latest activities)
-* a specific action (associated with the application) (e.g. create a new contact)Widgets are fronts for applications:
-They can either be:
-* a simple icon (to launch the application) (e.g. contact Rolodex)
-* a view of the data (with an option to launch the application) (e.g. a list of your important and their latest activities)
 * a specific action (associated with the application) (e.g. create a new contact)
-Users can create their own blank widgets and link them to resources (creating their own views).
-They can also select from pre-built widgets, etc.  
+Widgets are fronts for applications:  
+* Users can create their own blank widgets and link them to resources (creating their own views).
+* They can also select from pre-built widgets, etc.  
 
 ## Resources
 Resources are groupings of datasets:

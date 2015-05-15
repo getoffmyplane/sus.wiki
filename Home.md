@@ -12,8 +12,8 @@ Widgets are fronts for applications:
 * They can also select from pre-built widgets, etc.  
 
 ## Resources
-Resources are groupings of datasets:
-1.  The user can create a new, blank widget and name it "Customer Personas".
-2. They then add undefined resources to that widget and name them - the system will show them an auto-fill list of existing resources for them to choose from or they can create a new undefined resource. Undefined resources within a widget have a dashed underline
-3. When they are finished, the system will auto save the names they've given and add a link. If it's an existing resource, the link will take them to that resource. If it's new, the link will open a lightbox that will ask the user to select the resource type.
+Resources are groupings of datasets:  
+1. The user can create a new, blank widget and name it "Customer Personas".  
+2. They then add undefined resources to that widget and name them - the system will show them an auto-fill list of existing resources for them to choose from or they can create a new undefined resource. Undefined resources within a widget have a dashed underline  
+3. When they are finished, the system will auto save the names they've given and add a link. If it's an existing resource, the link will take them to that resource. If it's new, the link will open a lightbox that will ask the user to select the resource type.  
 4. Upon selection, the user will then fill out the form to input the data for that specific resource.

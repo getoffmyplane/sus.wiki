@@ -7,9 +7,11 @@ z = milestone
 build = commit number  
 
 ## [Unreleased] [Unreleased]   
-* Added: User creates new resource.  
 * Added: Widget link updates to point to created resource.  
 * Added: User also needs to be able to link to existing resources  
+
+## 0.0.1.8 [2015-05-21]
+* Added: New resource page for user to create new resources.  
 
 ## 0.0.1.7 [2015-05-21]  
 * Added: Clicking on new resource link from dashboard opens page in lightbox
@@ -43,7 +45,7 @@ build = commit number
 * Changed: Checkbox to bullets - looks better without bullets  
 
 [unreleased]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.8...HEAD
-[0.0.8]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.7...v0.0.8
+[0.0.1.8]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.7...v0.0.8
 [0.0.7]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.6...v0.0.7
 [0.0.6]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.5...v0.0.6
 [0.0.5]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.4...v0.0.5

@@ -28,15 +28,15 @@ build = commit number
 ## 0.0.1.4 (2015-05-15)  
 * Changed: Resource should be the default widget (i.e. new widget function creates resource)  
 
-## 0.0.1.3 (2015/05/14)  
+## 0.0.1.3 (2015-05-14)  
 * Added: full ToDo functionality (new rows, saving, etc.)
 * Added: dashed link to "new resource" ala new Wikipedia article functionality  
 
-## 0.0.1.2 (2015/05/14)  
+## 0.0.1.2 (2015-05-14)  
 * Changed: Resource CSS has been updated to match ToDos  
 * Added: "Add new resource" button  
 
-## 0.0.1.1 (2015/05/14)  
+## 0.0.1.1 (2015-05-14)  
 * Added: "Resource" widget type to plugin  
 * Added: to widget type toggle button cycle  
 * Added: "Resource icon

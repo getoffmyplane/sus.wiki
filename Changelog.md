@@ -1,6 +1,36 @@
 # Change Log
 All notable changes to this project will be documented in this file.
-This project adheres to [Semantic Versioning](http://semver.org/).
+
+## 0.0.1.7 [2015-05-21]  
+* Fixed: Clicking on new resource link from dashboard doesn't open page in lightbox  
+
+## 0.0.1.6 [2015-05-19]  
+* Added: Notes should be useable, self-expanding text areas that support [ENTER] within the text area.
+
+## 0.0.1.5 [2015-05-15]  
+* Added: Notes should all be sortable.
+* Added: Notes should line up under ToDo and Resource Items.
+* Added: Notes should be formatted in italics.  
+
+## 0.0.1.4 [2015-05-15]  
+* Changed: Resource should be the default widget (i.e. new widget function creates resource)  
+
+## 0.0.1.3 [2015/05/14]  
+* Added full ToDo functionality (new rows, saving, etc.)
+* Added dashed link to "new resource" ala new Wikipedia article functionality  
+
+## 0.0.1.2 [2015/05/14]  
+* Resource CSS has been updated to match ToDos  
+* Add new resource JS still not working  
+
+## 0.0.1.1 [2015/05/14]  
+* Added "Resource" widget type to plugin  
+* Added to widget type toggle button cycle  
+* Added "Resource icon
+
+## Not implemented  
+* Changed checkbox to bullets - looks better without bullets  
+* "Open link" on-hover over link pop-up requires page refresh before it shows up - removed functionality
 
 ## [Unreleased][unreleased]
 ### Changed

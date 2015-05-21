@@ -6,8 +6,14 @@ y = minor release
 z = milestone
 build = commit number  
 
+## [Unreleased] [Unreleased]   
+* Added: User creates new resource.  
+* Added: Widget link updates to point to created resource.  
+* Added: User also needs to be able to link to existing resources  
+
 ## 0.0.1.7 [2015-05-21]  
-* Fixed: Clicking on new resource link from dashboard doesn't open page in lightbox  
+* Added: Clicking on new resource link from dashboard opens page in lightbox
+* Removed: "Open link" on-hover over link pop-up requires page refresh before it shows up - removed functionality
 
 ## 0.0.1.6 [2015-05-19]  
 * Added: Notes should be useable, self-expanding text areas that support [ENTER] within the text area.
@@ -21,21 +27,20 @@ build = commit number
 * Changed: Resource should be the default widget (i.e. new widget function creates resource)  
 
 ## 0.0.1.3 [2015/05/14]  
-* Added full ToDo functionality (new rows, saving, etc.)
-* Added dashed link to "new resource" ala new Wikipedia article functionality  
+* Added: full ToDo functionality (new rows, saving, etc.)
+* Added: dashed link to "new resource" ala new Wikipedia article functionality  
 
 ## 0.0.1.2 [2015/05/14]  
-* Resource CSS has been updated to match ToDos  
-* Add new resource JS still not working  
+* Changed: Resource CSS has been updated to match ToDos  
+* Added: "Add new resource" button  
 
 ## 0.0.1.1 [2015/05/14]  
-* Added "Resource" widget type to plugin  
-* Added to widget type toggle button cycle  
-* Added "Resource icon
+* Added: "Resource" widget type to plugin  
+* Added: to widget type toggle button cycle  
+* Added: "Resource icon
 
 ## Not implemented  
-* Changed checkbox to bullets - looks better without bullets  
-* "Open link" on-hover over link pop-up requires page refresh before it shows up - removed functionality
+* Changed: Checkbox to bullets - looks better without bullets  
 
 [unreleased]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.8...HEAD
 [0.0.8]: https://github.com/olivierlacan/keep-a-changelog/compare/v0.0.7...v0.0.8

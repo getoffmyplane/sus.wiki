@@ -9,7 +9,7 @@ build = commit number
 ## [Unreleased] [Unreleased]   
 * Added: User also needs to be able to link to existing resources  
   
-## 0.0.1.9 [2015-06-03]
+## 0.0.1.9 (2015-06-03)
 * Added: Widget link updates to point to created resource.  
 
 ## [0.0.1.8 (2015-05-21)] (https://github.com/getoffmyplane/sus/commit/d4033deecba9cd7f1852704f96e7358eb1027d98?diff=split) 

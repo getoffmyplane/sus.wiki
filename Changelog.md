@@ -8,6 +8,7 @@ build = commit number
 
 ## [Unreleased] [Unreleased]   
 * Added: User also needs to be able to link to existing resources  
+* Style links like Wikipedia. If the resource has not been linked to an existing post, then it should be dashed underline and red. If it has, then it should be no underline and blue.  
   
 ## 0.0.1.9 (2015-06-03)
 * Added: Widget link updates to point to created resource.  

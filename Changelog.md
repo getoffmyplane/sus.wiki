@@ -7,8 +7,12 @@ z = milestone
 build = commit number  
 
 ## [Unreleased] [Unreleased]   
-* Added: User also needs to be able to link to existing resources  
-* Style links like Wikipedia. If the resource has not been linked to an existing post, then it should be dashed underline and red. If it has, then it should be no underline and blue.  
+  
+## 0.0.1.10 (2015-06-15)
+* Changed: Binding colourboxes to dynamically created resources now works without refreshing the page
+* Changed: Added BlockUI to prevent users from interrupting ajax calls
+* Added: Style unlinked resources like Wikipedia (unwritten articles)
+* Added: Link to exisitng resources (like GitHub)  
   
 ## 0.0.1.9 (2015-06-03)
 * Added: Widget link updates to point to created resource.  

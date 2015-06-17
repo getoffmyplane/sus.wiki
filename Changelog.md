@@ -7,6 +7,10 @@ z = milestone
 build = commit number  
 
 ## [Unreleased] [Unreleased]   
+
+## 0.0.1.11 (2015-06-17)
+* Changed: Screen options to Widget Manager (and toggle widgets)
+* Changed: "New Note" functionality to match resources & todos (append on enter instead of CTRL + Enter)
   
 ## 0.0.1.10 (2015-06-15)
 * Changed: Binding colourboxes to dynamically created resources now works without refreshing the page

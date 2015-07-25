@@ -6,7 +6,13 @@ y = minor release
 z = milestone
 build = commit number  
 
-## [Unreleased] [Unreleased]   
+## [Unreleased] [Unreleased]  
+  
+## 0.0.3.1 (2015-07-25)  
+* Added: Strategy pane, which remains consistent across pages  
+ 
+## 0.0.2.1 (2015-07-11)  
+* Added: Custom post types for people, personas, metrics, products, groups, channels & tables  
 
 ## 0.0.1.11 (2015-06-17)
 * Changed: Screen options to Widget Manager (and toggle widgets)

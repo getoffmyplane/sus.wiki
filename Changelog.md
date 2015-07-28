@@ -8,6 +8,14 @@ build = commit number
 
 ## [Unreleased] [Unreleased]  
   
+## 0.0.4.2 (2015-07-25)  
+* Changed: Fixed bug affecting passing names and urls from newly created personas back to dashboard widgets  
+* Changed: Colourbox size was restrictive - now takes up ~95% of the available screen real estate  
+  
+## 0.0.4.1 (2015-07-25)  
+* Added: User management system  
+* Added: Removed irrelevant menu items  
+  
 ## 0.0.3.1 (2015-07-25)  
 * Added: Strategy pane, which remains consistent across pages  
  
